@@ -127,7 +127,11 @@ python env_check.py
 
 Paste your terminal output here:
 
-```
+Name: Noor Ibrahim
+Python: 3.13.3
+NumPy: 2.3.3
+Goal: I would like to have a better understanding of how to express my creativity through projects.
+
 <Run Output: paste the lines printed by env_check.py>
 ```
 
